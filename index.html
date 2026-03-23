@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Don Vicente — Churrascos, hamburguesas y más en Lo Errazuriz 4437. Pide por WhatsApp.">
+  <title>Don Vicente — Churrascos &amp; Hamburguesas</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔥</text></svg>">
+</head>
+<body>
+
+  <!-- ═══════════════ NAVIGATION ═══════════════ -->
+  <nav class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#hero" class="nav-logo">
+        <img src="assets/logo.png" alt="Don Vicente Logo" class="logo-img">
+      </a>
+      <ul class="nav-links">
+        <li><a href="#menu">Carta</a></li>
+        <li><a href="#ubicacion">Ubicación</a></li>
+      </ul>
+      <button class="nav-hamburger" id="hamburger" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#menu" class="mobile-menu-link">Carta</a>
+    <a href="#ubicacion" class="mobile-menu-link">Ubicación</a>
+    <a href="https://wa.me/56972521711?text=Hola!%20Me%20gustaría%20realizar%20un%20pedido" target="_blank" rel="noopener" class="mobile-menu-link" style="color: #25d366;">Pedir por WhatsApp</a>
+  </div>
+
+  <!-- ═══════════════ HERO ═══════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero-video-container">
+      <video class="hero-video" id="hero-video" src="assets/hero-video.mp4" muted playsinline preload="auto"></video>
+      <div class="hero-overlay"></div>
+      <div class="hero-content container">
+        <div class="hero-tag">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2c.6 0 1 .4 1 1v2a1 1 0 1 1-2 0V3c0-.6.4-1 1-1zm0 15a5 5 0 1 0 0-10 5 5 0 0 0 0 10zm-7.07-2.93a1 1 0 0 1 0-1.41l1.42-1.42a1 1 0 1 1 1.41 1.42l-1.41 1.41a1 1 0 0 1-1.42 0zM3 13h2a1 1 0 1 0 0-2H3a1 1 0 0 0 0 2zm14.24-1.76a1 1 0 0 1 0-1.42l1.42-1.41a1 1 0 1 1 1.41 1.41l-1.41 1.42a1 1 0 0 1-1.42 0zM19 13h2a1 1 0 0 0 0-2h-2a1 1 0 0 0 0 2z"/></svg>
+          Desde siempre, con sabor
+        </div>
+        <h1 class="hero-title">
+          Don
+          <span class="accent">Vicente.</span>
+        </h1>
+        <p class="hero-subtitle">Churrascos artesanales, hamburguesas con carácter y el sabor que solo lo hecho con dedicación puede tener.</p>
+        <div class="hero-actions">
+          <a href="https://wa.me/56972521711?text=Hola!%20Me%20gustaría%20realizar%20un%20pedido" target="_blank" rel="noopener" class="btn-primary" id="hero-cta">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.75.75 0 0 0 .917.918l4.458-1.495A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75c-2.214 0-4.267-.726-5.926-1.955l-.413-.312-2.65.888.887-2.649-.313-.414A9.711 9.711 0 0 1 2.25 12c0-5.385 4.365-9.75 9.75-9.75S21.75 6.615 21.75 12s-4.365 9.75-9.75 9.75z"/></svg>
+            Pedir Ahora
+          </a>
+          <a href="#menu" class="btn-secondary">
+            Ver la Carta
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="scroll-indicator" id="scroll-indicator">
+        <span>Scroll</span>
+        <div class="line"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ MENU ═══════════════ -->
+  <section class="section menu-section" id="menu">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">Nuestra Carta</div>
+        <h2 class="section-title">Lo que nos hace <span class="accent">únicos.</span></h2>
+      </div>
+
+      <div class="menu-grid">
+
+        <!-- CHURRASCOS -->
+        <div class="menu-card featured reveal-stagger" id="card-churrascos">
+          <div class="menu-card-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 11h.01M11 15h.01M16 16c1.5-1.5 1.5-6-3-6s-4.5 4.5-3 6"/><path d="M12 4a8 8 0 0 0-8 8 8 8 0 0 0 8 8 8 8 0 0 0 8-8 8 8 0 0 0-8-8z"/><path d="M12 4v4"/><path d="m4.93 7.5 3.46 2"/><path d="m19.07 7.5-3.46 2"/></svg>
+          </div>
+          <div class="menu-card-image">
+            <img src="assets/churrasco.png" alt="Churrasco artesanal a la parrilla">
+          </div>
+          <h3 class="menu-card-title">Churrascos</h3>
+          <p class="menu-card-desc">Carne a la parrilla en pan artesanal. Elige tu variedad favorita — cada uno con su sazón y estilo.</p>
+          <div class="menu-varieties">
+            <span class="variety-tag">Completo</span>
+            <span class="variety-tag">Italiano</span>
+            <span class="variety-tag">Chacarero</span>
+            <span class="variety-tag">Queso (Luco)</span>
+            <span class="variety-tag">Champiñón-Queso</span>
+            <span class="variety-tag">Tomate Mayo</span>
+            <span class="variety-tag">Palta Mayo</span>
+            <span class="variety-tag">Tocino Queso (Don Vicente)</span>
+            <span class="variety-tag">Dinámico</span>
+            <span class="variety-tag">Chemilico</span>
+            <span class="variety-tag">A lo Pobre</span>
+          </div>
+          <a href="https://wa.me/56972521711?text=Hola!%20Me%20gustaría%20consultar%20por%20los%20churrascos%20🔥%20¿Cuál%20es%20el%20precio?" target="_blank" rel="noopener" class="menu-cta" data-category="churrascos">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            Consultar por WhatsApp
+          </a>
+        </div>
+
+        <!-- HAMBURGUESAS -->
+        <div class="menu-card reveal-stagger" id="card-hamburguesas">
+          <div class="menu-card-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11h18"/><path d="M3 15h18"/><path d="M5 11a8.4 8.4 0 0 1 1.5-4.5A7.8 7.8 0 0 1 12 4a7.8 7.8 0 0 1 5.5 2.5A8.4 8.4 0 0 1 19 11"/><path d="M4 15a1 1 0 0 0-1 1 3 3 0 0 0 3 3h12a3 3 0 0 0 3-3 1 1 0 0 0-1-1"/></svg>
+          </div>
+          <div class="menu-card-image">
+            <img src="assets/hamburguesa.png" alt="Hamburguesa gourmet con queso">
+          </div>
+          <h3 class="menu-card-title">Hamburguesas</h3>
+          <p class="menu-card-desc">Mismas variedades, mismo sabor auténtico — en formato hamburguesa.</p>
+          <div class="menu-varieties">
+            <span class="variety-tag">Completo</span>
+            <span class="variety-tag">Italiano</span>
+            <span class="variety-tag">Chacarero</span>
+            <span class="variety-tag">Queso (Luco)</span>
+            <span class="variety-tag">Champiñón-Queso</span>
+            <span class="variety-tag">Tomate Mayo</span>
+            <span class="variety-tag">Palta Mayo</span>
+            <span class="variety-tag">Tocino Queso (Don Vicente)</span>
+            <span class="variety-tag">Dinámico</span>
+            <span class="variety-tag">Chemilico</span>
+            <span class="variety-tag">A lo Pobre</span>
+          </div>
+          <a href="https://wa.me/56972521711?text=Hola!%20Me%20gustaría%20consultar%20por%20las%20hamburguesas%20🍔%20¿Cuál%20es%20el%20precio?" target="_blank" rel="noopener" class="menu-cta" data-category="hamburguesas">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            Consultar por WhatsApp
+          </a>
+        </div>
+
+        <!-- FAJITAS -->
+        <div class="menu-card reveal-stagger" id="card-fajitas">
+          <div class="menu-card-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a5 5 0 0 1 5 5v4a5 5 0 0 1-10 0V7a5 5 0 0 1 5-5z"/><path d="M8 14v1a4 4 0 0 0 8 0v-1"/><path d="M12 18v4"/><path d="M8 22h8"/></svg>
+          </div>
+          <div class="menu-card-image">
+            <img src="assets/fajitas.png" alt="Fajitas de carne sizzling">
+          </div>
+          <h3 class="menu-card-title">Fajitas de Carne</h3>
+          <p class="menu-card-desc">Carne jugosa con 4 ingredientes a tu elección. Arma tu combinación perfecta.</p>
+          <div class="menu-varieties">
+            <span class="variety-tag">4 ingredientes a elección</span>
+            <span class="variety-tag">Carne premium</span>
+          </div>
+          <a href="https://wa.me/56972521711?text=Hola!%20Me%20gustaría%20consultar%20por%20las%20fajitas%20de%20carne%20🥩%20¿Cuál%20es%20el%20precio?" target="_blank" rel="noopener" class="menu-cta" data-category="fajitas">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            Consultar por WhatsApp
+          </a>
+        </div>
+
+        <!-- MEGA CHURRASCO -->
+        <div class="menu-card special reveal-stagger" id="card-mega">
+          <div class="special-info">
+            <div class="menu-card-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5C7 4 7 7 7 7"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5C17 4 17 7 17 7"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+            </div>
+            <div class="menu-card-image">
+              <img src="assets/mega-churrasco.png" alt="Mega churrasco gigante para 4 personas">
+            </div>
+            <h3 class="menu-card-title">Mega Churrasco</h3>
+            <p class="menu-card-desc">Nuestro churrasco gigante — hecho para compartir. Ideal para reuniones, celebraciones o simplemente mucha hambre.</p>
+            <a href="https://wa.me/56972521711?text=Hola!%20Me%20gustaría%20consultar%20por%20el%20Mega%20Churrasco%20para%204%20personas%20🏆%20¿Cuál%20es%20el%20precio?" target="_blank" rel="noopener" class="menu-cta" data-category="mega">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              Consultar por WhatsApp
+            </a>
+          </div>
+          <div class="special-highlight">
+            <div class="special-highlight-number">4</div>
+            <div class="special-highlight-text">Personas por Mega Churrasco</div>
+          </div>
+        </div>
+
+        <!-- PAPAS FRITAS -->
+        <div class="menu-card reveal-stagger" id="card-papas">
+          <div class="menu-card-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v4.5"/><path d="M14 2v6.5"/><path d="M6 6v10a4 4 0 0 0 4 4h4a4 4 0 0 0 4-4V6"/><path d="M6 6h12"/></svg>
+          </div>
+          <div class="menu-card-image">
+            <img src="assets/papas.png" alt="Papas fritas doradas y crujientes">
+          </div>
+          <h3 class="menu-card-title">Papas Fritas</h3>
+          <p class="menu-card-desc">El acompañamiento perfecto. Crocantes por fuera, suaves por dentro.</p>
+          <a href="https://wa.me/56972521711?text=Hola!%20Me%20gustaría%20consultar%20por%20las%20papas%20fritas%20🍟%20¿Cuál%20es%20el%20precio?" target="_blank" rel="noopener" class="menu-cta" data-category="papas">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            Consultar por WhatsApp
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ═══════════════ UBICACIÓN ═══════════════ -->
+  <section class="section location-section" id="ubicacion">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">Encuéntranos</div>
+        <h2 class="section-title">Ven a <span class="accent">visitarnos.</span></h2>
+      </div>
+
+      <div class="location-grid">
+        <div class="location-map reveal">
+          <iframe
+            src="https://www.google.com/maps/embed/v1/place?key=AIzaSyBFw0Qbyq9zTFTd-tUY6dZWTgaQzuU17R8&q=Lo+Errazuriz+4437,+Chile&zoom=16"
+            id="google-map"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Ubicación de Don Vicente en Google Maps">
+          </iframe>
+        </div>
+
+        <div class="location-info">
+          <div class="location-detail reveal-stagger">
+            <div class="location-detail-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <h3>Dirección</h3>
+              <p>Lo Errazuriz 4437</p>
+            </div>
+          </div>
+
+          <div class="location-detail reveal-stagger">
+            <div class="location-detail-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div>
+              <h3>Teléfono</h3>
+              <p>+56 9 7252 1711</p>
+            </div>
+          </div>
+
+          <div class="location-detail reveal-stagger">
+            <div class="location-detail-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" fill="#25d366"/></svg>
+            </div>
+            <div>
+              <h3>WhatsApp</h3>
+              <p>Escríbenos para hacer tu pedido</p>
+            </div>
+          </div>
+
+          <a href="https://wa.me/56972521711?text=Hola!%20Me%20gustaría%20realizar%20un%20pedido%20en%20Don%20Vicente" target="_blank" rel="noopener" class="btn-primary" style="margin-top: 1rem; align-self: flex-start;">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" fill="currentColor"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.75.75 0 0 0 .917.918l4.458-1.495A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75c-2.214 0-4.267-.726-5.926-1.955l-.413-.312-2.65.888.887-2.649-.313-.414A9.711 9.711 0 0 1 2.25 12c0-5.385 4.365-9.75 9.75-9.75S21.75 6.615 21.75 12s-4.365 9.75-9.75 9.75z" fill="currentColor"/></svg>
+            Enviar Mensaje
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ═══════════════ CONTACTO CTA ═══════════════ -->
+  <section class="section contact-section" id="contacto">
+    <div class="container">
+      <div class="contact-content reveal">
+        <div class="section-label" style="justify-content: center;">Haz tu pedido</div>
+        <h2 class="contact-title">
+          ¿Listo para
+          <span class="accent">probar?</span>
+        </h2>
+        <p class="contact-desc">Escríbenos por WhatsApp y haz tu pedido. Respuesta rápida y sabor garantizado.</p>
+        <a href="https://wa.me/56972521711?text=Hola!%20Me%20gustaría%20realizar%20un%20pedido%20en%20Don%20Vicente" target="_blank" rel="noopener" class="contact-btn" id="contact-cta">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.75.75 0 0 0 .917.918l4.458-1.495A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75c-2.214 0-4.267-.726-5.926-1.955l-.413-.312-2.65.888.887-2.649-.313-.414A9.711 9.711 0 0 1 2.25 12c0-5.385 4.365-9.75 9.75-9.75S21.75 6.615 21.75 12s-4.365 9.75-9.75 9.75z"/></svg>
+          Pedir por WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ FOOTER ═══════════════ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <img src="assets/logo.png" alt="Don Vicente Logo" class="logo-img-footer">
+      </div>
+      <p class="footer-text">Lo Errazuriz 4437 — Hecho con dedicación.</p>
+    </div>
+  </footer>
+
+  <!-- ═══════════════ FLOATING WHATSAPP ═══════════════ -->
+  <a href="https://wa.me/56972521711?text=Hola!%20Me%20gustaría%20realizar%20un%20pedido%20en%20Don%20Vicente" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Contactar por WhatsApp" id="whatsapp-float">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.75.75 0 0 0 .917.918l4.458-1.495A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75c-2.214 0-4.267-.726-5.926-1.955l-.413-.312-2.65.888.887-2.649-.313-.414A9.711 9.711 0 0 1 2.25 12c0-5.385 4.365-9.75 9.75-9.75S21.75 6.615 21.75 12s-4.365 9.75-9.75 9.75z"/></svg>
+  </a>
+
+  <script src="app.js"></script>
+</body>
+</html>
